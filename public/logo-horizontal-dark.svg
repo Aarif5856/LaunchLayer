@@ -1,0 +1,20 @@
+<svg width="600" height="120" viewBox="0 0 600 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Icon -->
+  <defs>
+    <linearGradient id="launchGradient" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1A73FF"/>
+      <stop offset="100%" stop-color="#4AF2FF"/>
+    </linearGradient>
+  </defs>
+
+  <polygon points="60,15 78,30 42,30" fill="url(#launchGradient)"/>
+  <rect x="46" y="34" width="28" height="7" rx="2" fill="url(#launchGradient)"/>
+  <rect x="42" y="45" width="36" height="7" rx="2" fill="url(#launchGradient)"/>
+  <rect x="38" y="56" width="44" height="7" rx="2" fill="url(#launchGradient)"/>
+
+  <!-- Text "LaunchLayer" -->
+  <text x="110" y="55" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="40" font-weight="700" fill="#FFFFFF">
+    LaunchLayer
+  </text>
+</svg>
+
